@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+body {
+  background-color: #2a1a1a;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #7D5A5A #4D2C2C;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #4D2C2C;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #7D5A5A;
+  border-radius: 10px;
+  border: 2px solid #4D2C2C;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}

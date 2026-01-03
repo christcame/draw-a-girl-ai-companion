@@ -1,0 +1,5 @@
+{
+  "name": "Draw-A-Girl AI Companion",
+  "description": "An AI-powered character generator that uses dice rolls to create unique female characters, generate their images, backstories, and more.",
+  "requestFramePermissions": []
+}
